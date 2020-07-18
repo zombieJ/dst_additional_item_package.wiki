@@ -6,3 +6,4 @@
   * [服饰](https://github.com/zombieJ/dst_additional_item_package/wiki/%E6%9C%8D%E9%A5%B0)
   * [建筑](https://github.com/zombieJ/dst_additional_item_package/wiki/%E5%BB%BA%E7%AD%91)
   * [雕塑](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%9B%95%E5%A1%91)
+  * [食物](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%A3%9F%E7%89%A9)
