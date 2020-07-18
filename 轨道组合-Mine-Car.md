@@ -13,6 +13,16 @@ Players can repair the minecart through the plank, and each plank is repaired tw
 
 ### 配方 Recipe
 
+![image](https://user-images.githubusercontent.com/5378891/87838766-a9722300-c8ca-11ea-8468-d4b34d963536.png)
+
+二本科技 Tech 2
+
+| 材料 Stuff | 数量 Amount |
+| --- | --- |
+| ![boards](https://user-images.githubusercontent.com/5378891/87839351-0a9af600-c8cd-11ea-84b8-4ad435c2a8d3.png) | 5 |
+
+---
+
 ![image](https://user-images.githubusercontent.com/5378891/87838828-da525800-c8ca-11ea-94ae-49e8bb1c7dc0.png)
 
 二本科技，每次能制作 4 份。 Tech 2, get 4 by each making.
