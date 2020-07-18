@@ -1,1 +1,3 @@
-Welcome to the dst_additional_item_package wiki!
+欢迎来到额外物品包 Wiki 页面，在这里会详细列举 mod 中的物品以及其对应的效果。
+
+你可以根据右侧导航进行查询。
