@@ -2,7 +2,7 @@
   * [轨道](https://github.com/zombieJ/dst_additional_item_package/wiki/%E8%BD%A8%E9%81%93%E7%BB%84%E5%90%88)
   * [治疗](https://github.com/zombieJ/dst_additional_item_package/wiki/%E6%B2%BB%E7%96%97%E7%89%A9%E5%93%81)
   * [魔法](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%AD%94%E6%B3%95%E7%89%A9%E5%93%81)
-  * [武器](https://github.com/zombieJ/dst_additional_item_package/wiki/%E6%AD%A6%E5%99%A8)
+  * [战斗](https://github.com/zombieJ/dst_additional_item_package/wiki/%E6%88%98%E6%96%97)
   * [服饰](https://github.com/zombieJ/dst_additional_item_package/wiki/%E6%9C%8D%E9%A5%B0)
   * [建筑](https://github.com/zombieJ/dst_additional_item_package/wiki/%E5%BB%BA%E7%AD%91)
   * [雕塑](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%9B%95%E5%A1%91)
