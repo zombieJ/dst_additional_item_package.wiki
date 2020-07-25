@@ -2,4 +2,4 @@
 
 你可以根据右侧导航进行查询。
 
-![image](https://user-images.githubusercontent.com/5378891/87852669-87ae8580-c936-11ea-933f-95269a237ce2.png)
+![image](https://user-images.githubusercontent.com/5378891/88458872-93182880-cec3-11ea-9a01-7700b762cb8a.png)
