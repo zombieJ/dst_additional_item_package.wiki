@@ -7,5 +7,5 @@
   * [建筑](https://github.com/zombieJ/dst_additional_item_package/wiki/%E5%BB%BA%E7%AD%91)
   * [雕塑](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%9B%95%E5%A1%91)
   * [食物](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%A3%9F%E7%89%A9)
-  * 特别
+  * 特别内容
     * [神秘权杖](https://github.com/zombieJ/dst_additional_item_package/wiki/%E7%A5%9E%E7%A7%98%E6%9D%83%E6%9D%96)
