@@ -2,4 +2,5 @@
 
 你可以根据右侧导航进行查询。
 
-![image](https://user-images.githubusercontent.com/5378891/88458872-93182880-cec3-11ea-9a01-7700b762cb8a.png)
+![DouSpecter_cn](https://user-images.githubusercontent.com/5378891/94934732-b46a4600-04fe-11eb-8150-2f52996e1989.png)
+
