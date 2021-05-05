@@ -10,3 +10,4 @@
   * [食物](https://github.com/zombieJ/dst_additional_item_package/wiki/%E9%A3%9F%E7%89%A9)
   * 特别内容
     * [神秘权杖](https://github.com/zombieJ/dst_additional_item_package/wiki/%E7%A5%9E%E7%A7%98%E6%9D%83%E6%9D%96)
+    * [诡影迷踪](https://github.com/zombieJ/dst_additional_item_package/wiki/%E8%AF%A1%E5%BD%B1%E8%BF%B7%E8%B8%AA)
